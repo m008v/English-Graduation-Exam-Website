@@ -1,0 +1,20 @@
+{
+  "name": "english-tot-nghiep",
+  "version": "1.0.0",
+  "description": "Trang web thi thử tốt nghiệp THPT Quốc Gia môn Tiếng Anh có chống gian lận, xáo trộn đáp án và tra từ vựng.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": [
+    "thpt-exam",
+    "english",
+    "quiz"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
